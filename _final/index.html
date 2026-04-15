@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHRF</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5/dist/fancybox/fancybox.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- header -->
+    <header class="main-header g_header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-white w-100 fixed-top">
+                <a class="navbar-brand fw-bold" href="#home">
+                    <img src="images/logo_dark.png" alt="Logo">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+
+                    <div class="offcanvas-header d-lg-none">
+                        <img src="images/logo_dark.png" alt="Logo" style="height: 40px;">
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#conditions">Conditions</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#healing-approach">Healing Approach</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#team">Our Team</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        </ul>
+
+                        <div class="nav-button d-flex align-items-center">
+                            <a href="#"><button type="button" class="btn">Download Free Guide</button></a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- end header -->
+
+    <!-- banner -->
+    <section id="home" class="banner-section">
+        <div class="home-banner">
+            <div class="hero-bg">
+                <h1 class="big-title" data-aos="fade-down" data-aos-duration="2000">HEAL NATURALLY</h1>
+                <h2 class="banner-title text-white" data-aos="fade-up" data-aos-duration="2000">NO SURGERY,<span> NO
+                        PILLS</span></h2>
+                <div class="circle-shape">
+                    <img src="images/shape-circle.png" alt="">
+                </div>
+                <div class="lady " data-aos="fade-up" data-aos-duration="2000">
+                    <img src="images/banner/lady.png" alt="">
+                </div>
+            </div>
+            <div class="hero-content">
+                <h2 class="div-title text-white">3–14 Day Residential Retreat with Yoga, <br>
+                    Ayurveda & Naturopathy for Natural Healing</h2>
+                <div class="nav-button">
+                    <a href="#"><button type="button" class="btn">Download Free Guide</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Banner -->
+
+    <!-- free guide -->
+    <section class="free-guide overflow-hidden" id="contact">
+        <div class="container">
+            <div class="guide-content">
+                <h2 class="main-subtitle">Download <br> Your Free Guide</h2>
+            </div>
+            <div class="guide-para d-flex">
+                <p>Why Your Heart & Joints Need the Same <br>
+                    Healing Approach and How to Start Today!</p>
+            </div>
+            <div class="row">
+                <div class="col-md-8 py-4">
+                    <form class="row g-3" data-aos="zoom-in" data-aos-duration="2000">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="tel" class="form-control" id="inputContact" placeholder="Contact Number"
+                                required>
+                        </div>
+                        <div class="col-md-6">
+                            <select class="form-select">
+                                <option selected>Primary Health Concern</option>
+                                <option>Neck / Shoulder Pain</option>
+                                <option>Back Pain</option>
+                                <option>Knee Joint Pain</option>
+                                <option>Multiple Pains</option>
+                                <option>PCOD / PCOS</option>
+                                <option>Diabetes / High Blood Sugar</option>
+                                <option>Cardiac Health</option>
+                                <option>Other (Please specify)</option>
+
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <select class="form-select">
+                                <option selected>Have you tried other treatments before?</option>
+                                <option>Yes — medication only</option>
+                                <option>Yes — alternative therapy</option>
+                                <option>Yes — both</option>
+                                <option>No</option>
+
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <select class="form-select">
+                                <option selected>Preferred Program Duration</option>
+                                <option>3 Days</option>
+                                <option>7 Days</option>
+                                <option>14 Days</option>
+                            </select>
+                        </div>
+                        <h4 class="div-title py-3">Are you ready to travel to Udupi, Karnataka for the retreat?</h4>
+                        <div class="d-flex align-items-center  custom-radio-group">
+                            <label class="custom-radio">
+                                <input type="radio" name="travel" checked><span></span>Yes
+                            </label>
+                            <label class="custom-radio">
+                                <input type="radio" name="travel"><span></span>No
+                            </label>
+                        </div>
+                        <div class="nav-button d-flex align-items-center">
+                            <a href="#"><button type="button" class="btn">Download Free Guide</button></a>
+                        </div>
+                    </form>
+                    <div class="health-guide">
+                        <div class="health-item" data-aos="fade-up" data-aos-duration="1000">
+                            <div class="health-benifits">
+                                <img src="images/icon/belly.png" alt="">
+                                <h4 class="div-title text-center">Relieve <br>Pain</h4>
+                            </div>
+                        </div>
+                        <div class="health-item" data-aos="fade-up" data-aos-duration="1500">
+                            <div class="health-benifits">
+                                <img src="images/icon/brain.png" alt="">
+                                <h4 class="div-title text-center">Balance <br>Hormones</h4>
+                            </div>
+                        </div>
+                        <div class="health-item" data-aos="fade-up" data-aos-duration="2000">
+                            <div class="health-benifits">
+                                <img src="images/icon/diabetes.png" alt="">
+                                <h4 class="div-title text-center">Improve <br>Blood Sugar</h4>
+                            </div>
+                        </div>
+                        <div class="health-item" data-aos="fade-up" data-aos-duration="2500">
+                            <div class="health-benifits">
+                                <img src="images/icon/handshake.png" alt="">
+                                <h4 class="div-title text-center">Support <br>Heart Health</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-duration="3000">
+                    <div class="guide-right">
+                        <img src="images/guide-right.jpg" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end free guide -->
+
+    <!-- pain -->
+    <section class="pain-section position-relative">
+        <div class="pain-section-bg">
+            <h2 class="main-title text-center text-white py-4">Pain Point Section</h2>
+            <h4 class="div-maintitle text-center">Still living with pain or health issues despite years <br> of
+                treatment?</h4>
+            <p class="pain-p text-center py-3">You're not alone. Many people struggle because they unknowingly repeat
+                patterns
+                <br>
+                that block the body's ability to heal:
+            </p>
+            <div class="pain-swiper swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="1500">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-1.jpg" alt=""></div>
+                            <p class="fw-bold">Managing pain with painkillers instead of root-cause treatment</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="2000">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-2.jpg" alt=""></div>
+                            <p class="fw-bold">Crash dieting or skipping meals without medical guidance</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="2500">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-3.jpg" alt=""></div>
+                            <p class="fw-bold">Ignoring stress, sleep, and recovery</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="3000">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-4.jpg" alt=""></div>
+                            <p class="fw-bold">Blindly following generic health advice</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="3500">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-5.jpg" alt=""></div>
+                            <p class="fw-bold">Neglecting lifestyle rehabilitation after diagnosis</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="1500">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-1.jpg" alt=""></div>
+                            <p class="fw-bold">Managing pain with painkillers instead of root-cause treatment</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="2000">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-2.jpg" alt=""></div>
+                            <p class="fw-bold">Crash dieting or skipping meals without medical guidance</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="2500">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-3.jpg" alt=""></div>
+                            <p class="fw-bold">Ignoring stress, sleep, and recovery</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="3000">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-4.jpg" alt=""></div>
+                            <p class="fw-bold">Blindly following generic health advice</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-aos="zoom-in" data-aos-duration="3500">
+                        <div class="pain-slide">
+                            <div class="pain-point-slide"><img src="images/slider-5.jpg" alt=""></div>
+                            <p class="fw-bold">Neglecting lifestyle rehabilitation after diagnosis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end pain -->
+
+    <!-- root cause strat -->
+    <section class="root-cause" id="conditions">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="main-title text-center">We address the root causes of:</h1>
+                </div>
+                <!-- Left Column -->
+                <div class="col-lg-3 left-cause" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="causes-inner" data-aos="zoom-in" data-aos-duration="1500">
+                        <div class="cause-icons">
+                            <img src="images/icon/injury.png" alt="">
+                        </div>
+                        <div class="cause-content">
+                            <h2 class="div-subtitle">Neck & Shoulder <br>Pain</h2>
+                            <p>Up to 85% pain relief <br>
+                                with Yoga, Ayurveda & <br>
+                                Naturopathy therapy</p>
+                        </div>
+                    </div>
+
+                    <div class="causes-inner">
+                        <div class="cause-icons">
+                            <img src="images/icon/back-pain.png" alt="">
+                        </div>
+                        <div class="cause-content ">
+                            <h2 class="div-subtitle">Back Pain</h2>
+                            <p>Improved mobility and <br>
+                                relief without surgery <br>
+                                or painkillers</p>
+                        </div>
+                    </div>
+
+                    <div class="causes-inner">
+                        <div class="cause-icons">
+                            <img src="images/icon/knee-pain.png" alt="">
+                        </div>
+                        <div class="cause-content ">
+                            <h2 class="div-subtitle">Knee Joint Pain</h2>
+                            <p>Regain flexibility and <br>
+                                reduce stiffness naturally</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Center Image -->
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1500">
+                    <div class="center-img">
+                        <img src="images/root-girl.png" alt="">
+                        <div class="circle-shape">
+                            <img src="images/shape-circle-2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="col-lg-3 right-cause" data-aos="fade-up" data-aos-duration="1500">
+
+                    <div class="causes-inner-1">
+                        <div class="cause-icons">
+                            <img src="images/icon/pcod.png" alt="">
+                        </div>
+                        <div class="cause-content ">
+                            <h2 class="div-subtitle ">PCOD & PCOS</h2>
+                            <p>Restoring hormonal <br>
+                                balance naturally</p>
+                        </div>
+                    </div>
+
+                    <div class="causes-inner-1">
+                        <div class="cause-icons">
+                            <img src="images/icon/diab-2.png" alt="">
+                        </div>
+                        <div class="cause-content ">
+                            <h2 class="div-subtitle">Type 2 Diabetes</h2>
+                            <p>Improving sugar levels <br>
+                                without extreme diets</p>
+                        </div>
+                    </div>
+
+                    <div class="causes-inner-1">
+                        <div class="cause-icons">
+                            <img src="images/icon/wellness.png" alt="">
+                        </div>
+                        <div class="cause-content ">
+                            <h2 class="div-subtitle">Cardiac Wellness</h2>
+                            <p>Supporting heart health <br>
+                                and circulation through <br>
+                                safe, monitored practices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end root cause -->
+
+    <!-- counter section -->
+    <section class="counter-sec">
+        <div class="counter-circle">
+            <img src="images/shape-circle-2.png" alt="">
+        </div>
+        <div class="container ">
+            <div class="values text-center">
+                <div class="row">
+                    <div class="col">
+                        <h2><span class="counter-value" data-target="3">0</span>+</h2>
+                        <p class="fw-bold">Programs</p>
+                    </div>
+                    <div class="col">
+                        <h2><span class="counter-value" data-target="10">0</span>+</h2>
+                        <p class="fw-bold">Instructors</p>
+                    </div>
+                    <div class="col">
+                        <h2><span class="counter-value" data-target="5">0</span>+</h2>
+                        <p class="fw-bold">Years</p>
+                    </div>
+                    <div class="col">
+                        <h2><span class="counter-value" data-target="5">0</span>K+</h2>
+                        <p class="fw-bold">Happy Clients</p>
+                        <div class="counter-circle-2">
+                            <img src="images/shape-circle-2.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end counter -->
+
+    <!-- Healing  -->
+    <section class="healing text-center" id="healing-approach">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="main-title text-center">The SHRF Healing Approach</h2>
+                </div>
+
+                <div class="col-md-4 col-6">
+                    <div class="heal-inner left-heal">
+                        <div class="heal-icons">
+                            <img src="images/icon/pill.png" alt="">
+                        </div>
+                        <div class="healing-content">
+                            <p>Managing pain with <br> painkillers instead of <br> root-cause treatment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-6">
+                    <div class="heal-inner">
+                        <div class="heal-icons">
+                            <img src="images/icon/food.png" alt="">
+                        </div>
+                        <div class="healing-content">
+                            <p>Crash dieting or skipping <br> meals without medical <br> guidance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-6">
+                    <div class="heal-inner right-heal">
+                        <div class="heal-icons">
+                            <img src="images/icon/weariness.png" alt="">
+                        </div>
+                        <div class="healing-content">
+                            <p>Ignoring stress, sleep, <br> and recovery</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-6">
+                    <div class="heal-inner left-heal">
+                        <div class="heal-icons">
+                            <img src="images/icon/message.png" alt="">
+                        </div>
+                        <div class="healing-content">
+                            <p>Blindly following generic <br> health advice</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-6 d-md-block">
+                    <div class="heal-inner">
+                        <div class="heal-img">
+                            <img src="images/icon/Shape-4.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-6">
+                    <div class="heal-inner right-heal">
+                        <div class="heal-icons">
+                            <img src="images/icon/hospic.png" alt="">
+                        </div>
+                        <div class="healing-content">
+                            <p>Neglecting lifestyle <br> rehabilitation after <br> diagnosis</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="healped-approach">
+                    <div class="col-12">
+                        <h2 class="div-maintitle text-white">We’ve helped <span>400+</span> individuals naturally <br>
+                            improve mobility, hormonal balance, blood sugar, <br> and heart health — often within just 7
+                            days.
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- healing end -->
+    <!-- healing team -->
+    <section class="healing-team" id="team">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="healing-left">
+                    <img src="images/yoga.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="doctor-img">
+                    <img src="images/doctor.png" alt="">
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="healing-right">
+                    <h2 class="main-title">Meet Your Healing Team</h2>
+                    <div class="doctor text-white">
+                        <h2 class="div-subtitle">Dr. Vivek A. Udupa</h2>
+                    </div>
+                    <p class="healing-team-content ">
+                        Specialist in integrative healing for pain and lifestyle <br>
+                        disorder reversal through Yoga, Ayurveda & Naturopathy
+                    </p>
+                    <div class="location">
+                        <i class="fa-solid fa-location-dot d-flex">
+                            <p class="div-subtitle fw-bold "> Near Udupi, Karnataka</p>
+                        </i>
+                        <p class="text-black px-4">Residential 7-day program with meals, therapies, <br>
+                            and consultations included</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- end healing -->
+    <!-- testimonial -->
+    <section class="testimonials-section">
+        <h2 class="main-title testimonial-head">What Our Clients Say</h2>
+
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <p class="tc-text">My shoulder pain that lasted 3 years is now <br> almost gone. I can sleep without
+                        <br>
+                        discomfort for the first time in years.
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar"><img src="images/icon/testi-avtar.jpg" alt=""></div>
+                        <div class="author-info">
+                            <div class="tc-name fw-bold">Suresh K.</div>
+                            <div class="tc-org">Mangalore</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <p class="tc-text">“No painkillers needed for my knee <br>.
+                        pain since the program. Walking is so much easier.
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar"><img src="images/icon/testi-avtar.jpg" alt=""></div>
+
+                        <div class="author-info">
+                            <div class="tc-name fw-bold">Meera D.</div>
+                            <div class="tc-org">Bangalore</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <p class="tc-text">PCOS symptoms are under control. More energy, <br> better focus — I wish I had
+                        come here earlier.
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar"><img src="images/icon/testi-avtar.jpg" alt=""></div>
+
+                        <div class="author-info">
+                            <div class="tc-name fw-bold">Anamika</div>
+                            <div class="tc-org">Dubai</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <p class="tc-text">My fasting sugar dropped from 180 to 110 <br>in a week. I feel lighter and more
+                        active than I have in years.
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar"><img src="images/icon/testi-avtar.jpg" alt=""></div>
+
+                        <div class="author-info">
+                            <div class="tc-name fw-bold">Rajesh P.</div>
+                            <div class="tc-org">Mumbai</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <p class="tc-text">My shoulder pain that lasted 3 years is now <br>almost gone. I can sleep without
+                        <br>
+                        discomfort for the first time in years.
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar"><img src="images/icon/testi-avtar.jpg" alt=""></div>
+
+                        <div class="author-info">
+                            <div class="tc-name fw-bold">Suresh K.</div>
+                            <div class="tc-org">Mangalore</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+    <!-- end testimonial -->
+
+    <!-- gallery -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+
+            <div class="page-header">
+                <div class="view-all">
+                    <h1 class="main-title">Gallery</h1>
+                    <a href="#">View All</a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="masonry">
+                    <div class="g-item" data-aos="zoom-in" data-aos-duration="2000">
+                        <a href="images/gallery/1.jpg" data-fancybox="gallery">
+                            <img src="images/gallery/1.jpg" alt="" />
+                            <div class="g-overlay">
+                                <div class="g-zoom"><i class="fa-solid fa-compress"></i></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="g-item" data-aos="zoom-in" data-aos-duration="2000">
+                        <a href="images/gallery/2.jpg" data-fancybox="gallery">
+                            <img src="images/gallery/2.jpg" alt="" />
+                            <div class="g-overlay">
+                                <div class="g-zoom"><i class="fa-solid fa-compress"></i></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="g-item" data-aos="zoom-in" data-aos-duration="2000">
+                        <a href="images/gallery/3.jpg" data-fancybox="gallery">
+                            <img src="images/gallery/3.jpg" alt="" />
+                            <div class="g-overlay">
+                                <div class="g-zoom"><i class="fa-solid fa-compress"></i></div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="g-item" data-aos="zoom-in" data-aos-duration="2000">
+                        <a href="images/gallery/4.jpg" data-fancybox="gallery">
+                            <img src="images/gallery/4.jpg" alt="" />
+                            <div class="g-overlay">
+                                <div class="g-zoom"><i class="fa-solid fa-compress"></i></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="g-item" data-aos="zoom-in" data-aos-duration="2000">
+                        <a href="images/gallery/6.jpg" data-fancybox="gallery">
+                            <img src="images/gallery/6.jpg" alt="" />
+                            <div class="g-overlay">
+                                <div class="g-zoom"><i class="fa-solid fa-compress"></i></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="g-item" data-aos="zoom-in" data-aos-duration="2000">
+                        <a href="images/gallery/5.jpg" data-fancybox="gallery">
+                            <img src="images/gallery/5.jpg" alt="" />
+                            <div class="g-overlay">
+                                <div class="g-zoom"><i class="fa-solid fa-compress"></i></div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- end gallery -->
+    <!-- footer start -->
+    <footer class="footer">
+        <div class="container">
+                <div class="row footer-grid">
+                    <!-- Column 1: Contact Info -->
+                    <div class="footer-col  col-md-3">
+                        <h4>Contact Info</h4>
+                        <div class="contact-item">
+                            <!-- Email icon -->
+                            <img src="images/icon/email.png" alt="">
+                            <span>info@shrfyoga.com</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <!-- Phone icon -->
+                            <img src="images/icon/call-i.png" alt="">
+                            <span>9606 0312 31 | 9606 0312 32</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <!-- Pin icon -->
+                            <img src="images/icon/pin.png" alt="">
+                            <span>
+                                S.H.R.F Yoga Bana,<br>
+                                Unit of Divine Park Trust (Regd)<br>
+                                Moodu Giliyaru, Kota Post, Udupi District,<br>
+                                Karnataka Pin - 576221
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Corporate Office -->
+                    <div class="footer-col  col-md-3">
+                        <h4>S.H.R.F Corporate Office</h4>
+
+                        <div class="contact-item">
+                            <img src="images/icon/email.png" alt="">
+                            <span>info@shrfyoga.com</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <img src="images/icon/call-i.png" alt="">
+                            <span>8046 8103 75</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <img src="images/icon/pin.png" alt="">
+                            <span>
+                                S.H.R.F Yoga Bana, 2nd Floor, SAI PREMA<br>
+                                Christ Lane, No.39<br>
+                                Krishnangagar, Hosur Main Road,<br>
+                                Industrial Area, Koramangala,<br>
+                                Bengaluru, Karnataka 560029
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Quick Links -->
+                    <div class="footer-col  col-md-2">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#servicegrid">Programs</a></li>
+                            <li><a href="#conditions">Conditions</a></li>
+                            <li><a href="#healing">Healing Approach</a></li>
+                            <li><a href="#gallery">Our Gallery</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: PDF Promo Card -->
+                    <div class="footer-col col-md-4">
+                        <div class="pdf-card">
+                            <div class="pdf-card-body">
+                                <div class="card-button">
+                                    <a href="">Get the Free PDF</a>
+                                </div>
+                                <p class="pdf-card-subtitle">Reveals what's holding back your recovery :</p>
+                                <p class="pdf-card-title">
+                                    "Why Your Heart &amp; Joints <br> Need the Same Healing Approach <br> and How to
+                                    Start
+                                    Today"
+                                </p>
+                                <a href="#" class="pdf-card-btn">Download Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- /.footer-grid -->
+         
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2026 SHRF YOGA Bana. All rights reserved. Designed by
+                    <a href="https://goyalinfotech.com/" target="_blank">Goyal Infotech</a>
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
